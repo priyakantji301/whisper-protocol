@@ -1,0 +1,16 @@
+[workspace]
+members = [
+    "crates/whisper-core",
+    "crates/whisper-relay",
+    "crates/whisper-tui",
+    "whisper-desktop/src-tauri",
+]
+resolver = "2"
+
+[workspace.dependencies]
+ed25519-dalek = { version = "2.1", features = ["rand_core"] }
+sha2 = "0.10"
+ratatui = "0.26"
+crossterm = "0.27"
+serde = { version = "1.0", features = ["derive"] }
+rand = "0.8"

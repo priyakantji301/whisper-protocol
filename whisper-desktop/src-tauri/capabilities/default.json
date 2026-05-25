@@ -1,0 +1,13 @@
+{
+  "identifier": "default",
+  "description": "Allow all core and shell operations",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "shell:all",
+    "core:event:default",
+    "core:window:default",
+    "core:canvas:default",
+    "core:image:default"
+  ]
+}
